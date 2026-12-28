@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*secret*
+.run/
+.kit/
+transcripts*.tar.gz
+*.log

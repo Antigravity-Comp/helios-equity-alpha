@@ -1,0 +1,16 @@
+{
+  "name": "helios-equity-alpha",
+  "version": "1.0.0",
+  "description": "Low-volatility intraday US large-cap quality momentum & cross-ETF relative-value strategy for predicted-stocks-week-01 optimizing MPPM(gamma=10).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "bind": "node node/bind.mjs",
+    "bot": "node --max-old-space-size=64 node/bot.mjs",
+    "sandbox": "node main.ts",
+    "test": "node --test test/*.test.mjs"
+  }
+}
